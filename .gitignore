@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.vscode/
+.venv/
+venv/
+public_data/
+submission/
+*.pth
+*.pt
+*.zip
+*.safetensors
+.env
+.ipynb_checkpoints/
